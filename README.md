@@ -12,14 +12,6 @@ It is built for real-world inventory environments where speed, accuracy, and sca
 🌐 Web-Based Interface — Simple and clean UI for easy usage
 ☁️ Cloud Ready Deployment — Works on Railway / cloud hosting (24/7 access)
 
-🧠 Technology Stack
-Python (Flask)
-PyTorch
-Transformers (DINOv2)
-Pandas & NumPy
-Google Sheets (Live CSV Data Source)
-Embedding Similarity Search (Vector Matching)
-Gunicorn (Production Server)
 
 🧠 Technology Stack
 Python (Flask)
