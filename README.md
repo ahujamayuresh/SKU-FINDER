@@ -1,42 +1,48 @@
-SKU Finder AI — Product Recognition System
+# SKU Finder AI — Image-Based Product Recognition
 
-SKU Finder AI is an advanced image-based product identification system designed for fast and accurate inventory matching. The system uses deep learning (DINOv2 embeddings) to analyze product images and instantly match them with the closest SKU available in the database.
+**Find any product from its photo in seconds. No SKU code needed.**
 
-It is built for real-world inventory environments where speed, accuracy, and scalability are critical.
-🚀 Key Features
-📸 Image-to-SKU Matching — Upload any product image and get instant SKU prediction
-⚡ Fast Vector Search (10K+ Images) — Optimized similarity search using embeddings
-🎯 High Accuracy Matching — Deep learning based visual understanding (DINOv2)
-📊 Top 10 Similar Products — Ranked results with confidence scores
-📦 Live Inventory Data — Stock, WIP, MRP, and product image integration
-🌐 Web-Based Interface — Simple and clean UI for easy usage
-☁️ Cloud Ready Deployment — Works on Railway / cloud hosting (24/7 access)
+SKU Finder AI is an image-based product identification system built for real inventory work. Upload a product photo and the system instantly matches it with the closest SKU from a catalogue of 10,000+ product images, with live stock details.
 
+## Problem
+Warehouse, store and support teams often have a product in hand — or its photo — but no SKU code. Searching manually through thousands of SKUs is slow and error-prone.
 
-🧠 Technology Stack
-Python (Flask)
-PyTorch
-Transformers (DINOv2)
-Pandas & NumPy
-Google Sheets (Live CSV Data Source)
-Embedding Similarity Search (Vector Matching)
-Gunicorn (Production Server)
+## Solution
+- Upload, paste or drag-drop a product image
+- The image is converted into deep-learning embeddings (DINOv2)
+- Vector similarity search finds the closest matches in the catalogue
+- Top 10 similar products shown with confidence scores
+- Live inventory details displayed instantly: stock, WIP, MRP and product image
 
-🎯 Use Cases
-Inventory management systems
-E-commerce catalog matching
-Warehouse SKU identification
-Retail automation tools
-Visual product search engines
+## Key Features
+- **Image-to-SKU matching** — instant SKU prediction from a photo
+- **Fast vector search** — optimised similarity search across 10K+ images
+- **High accuracy** — DINOv2 deep-learning visual understanding
+- **Top 10 results** — ranked matches with confidence scores
+- **Live inventory data** — stock, WIP and MRP integration
+- **Web interface** — simple, clean UI for daily team use
+- **Cloud deployed** — 24/7 access from anywhere
 
-⚙️ How It Works
-User uploads a product image
-Image is converted into deep feature embeddings
-System compares embeddings with stored SKU database
-Top matching products are returned with confidence scores
-Inventory details (Stock, WIP, MRP) are displayed instantly
+## Technology Stack
+| Area | Tools |
+|---|---|
+| Language | Python |
+| Web framework | Flask, Gunicorn |
+| Deep learning | PyTorch, Transformers (DINOv2) |
+| Data | Pandas, NumPy, Google Sheets (live data source) |
+| Search | Embedding similarity / vector matching |
 
-👨‍💻 Developer
+## Use Cases
+- Inventory management and warehouse SKU identification
+- E-commerce catalogue matching
+- Retail automation
+- Visual product search
 
-Developed by Mayuresh Ahuja
-Built for intelligent inventory automation and scalable product recognition systems.
+## Impact
+- Product identification reduced from minutes of manual searching to seconds
+- Fewer wrong-SKU errors in inventory and dispatch work
+- Used daily by operations teams handling 8,300+ SKUs
+
+---
+
+**Developed by Mayuresh Ahuja** — Data Analyst | Business Intelligence | AI Automation
