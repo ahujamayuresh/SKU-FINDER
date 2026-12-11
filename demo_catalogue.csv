@@ -1,0 +1,6 @@
+sku,name,category,mrp,stock,image_path
+DEMO-001,Classic Brooch,Brooch,1499,240,images/DEMO-001.jpg
+DEMO-002,Golden Cufflink,Cufflink,1999,180,images/DEMO-002.jpg
+DEMO-003,Silver Bracelet,Bracelet,2499,95,images/DEMO-003.jpg
+DEMO-004,Pocket Square,Accessory,999,320,images/DEMO-004.jpg
+DEMO-005,Designer Button Set,Button,799,540,images/DEMO-005.jpg
